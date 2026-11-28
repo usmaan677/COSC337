@@ -1,0 +1,11 @@
+# Datasets (keep local, don't push)
+data/
+
+# Generated files (too big for GitHub, re-run 01_preprocessing.ipynb to make them)
+outputs/
+
+# macOS / Python / Jupyter clutter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/

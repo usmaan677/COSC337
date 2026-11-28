@@ -1,0 +1,17 @@
+,#1,#2,#3,#4,#5,#6,#7,#8,#9,#10
+ICML,learning,data,algorithm,model,algorithms,models,classification,kernel,linear,function
+NeurIPS,learning,model,algorithm,data,models,algorithms,inference,neural,bayesian,linear
+KDD,data,mining,clustering,algorithm,learning,model,classification,patterns,algorithms,time
+SIGMOD,data,query,database,queries,processing,databases,xml,systems,management,algorithms
+VLDB,data,query,queries,database,processing,xml,algorithms,databases,time,systems
+CVPR,image,images,object,recognition,3d,model,detection,segmentation,video,algorithm
+ICCV,image,images,object,3d,model,recognition,segmentation,detection,video,motion
+ACL,translation,language,word,model,semantic,corpus,text,models,words,learning
+CHI,design,user,users,interaction,social,people,hci,interface,information,mobile
+SIGIR,retrieval,search,query,information,document,web,documents,user,relevance,queries
+WWW,web,search,social,data,user,users,information,content,semantic,query
+ICRA,robot,control,robots,motion,robotic,force,model,planning,algorithm,mobile
+INFOCOM,network,networks,wireless,traffic,routing,nodes,packet,delay,channel,data
+ICSE,software,engineering,development,code,systems,developers,requirements,program,testing,test
+CCS,security,attacks,secure,privacy,attack,access,data,key,code,protocol
+STOC,log,algorithm,time,polynomial,approximation,bound,constant,graph,lower,bounds
