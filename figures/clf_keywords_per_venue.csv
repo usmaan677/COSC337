@@ -1,0 +1,17 @@
+venue,Naive Bayes (vs. average),Linear SVM (positive weights),words in both lists
+ICML,"gradient, convex, stochastic, svm, regression, convergence, gaussian, bayesian","empirical, theoretical, introduces, derive, learning, assumption, speech, ad",0
+NeurIPS,"neural, gaussian, convergence, bayesian, gradient, inference, convex, stochastic","neural, suggest, inference, setting, bounds, develop, dependent, gaussian",3
+KDD,"mining, association, discovery, clustering, patterns, clusters, pattern, prediction","mining, discovery, heterogeneous, clustering, solve, datasets, world, prediction",4
+SIGMOD,"join, schema, database, databases, xml, relational, queries, stream","database, databases, hoc, join, management, data, easy, studied",3
+VLDB,"schema, join, database, xml, index, indexing, databases, queries","magnitude, database, synthetic, extensive, indexing, characteristics, moving, typically",2
+CVPR,"texture, pixel, facial, illumination, stereo, appearance, scenes, scene","vision, image, recognition, embedded, pixel, face, computer, texture",2
+ICCV,"illumination, scene, stereo, cameras, scenes, appearance, facial, texture","aim, especially, art, obtain, benchmark, description, vision, exploit",0
+ACL,"translation, word, corpus, alignment, annotation, words, speech, languages","translation, corpus, annotation, generation, word, sense, baseline, outperforms",4
+CHI,"hci, touch, children, usability, participants, interfaces, display, interaction","hci, participants, usability, interfaces, implications, conducted, touch, design",5
+SIGIR,"retrieval, relevance, document, collections, documents, ranking, search, engines","retrieval, effectiveness, relevance, collection, collections, track, workshop, document",4
+WWW,"web, twitter, pages, page, media, sites, news, recommendation","web, machines, twitter, platform, semantic, open, recommendation, description",3
+ICRA,"manipulator, robots, robot, robotic, force, controller, forces, contact","robot, robotic, robots, planning, manipulator, autonomous, force, desired",5
+INFOCOM,"packet, wireless, delay, transmission, routing, throughput, scheduling, capacity","packet, extensive, simulations, wireless, throughput, networks, spectrum, internet",3
+ICSE,"software, engineering, developers, projects, development, code, students, team","software, engineering, requirements, developers, program, programs, testing, test",3
+CCS,"attack, attacks, security, secure, protocols, privacy, protocol, policies","security, attack, attacks, secure, key, practical, implement, hardware",4
+STOC,"polynomial, log, constant, bound, approximation, lower, bounds, prove","polynomial, constant, known, log, obtain, classical, areas, following",3

@@ -1,0 +1,17 @@
+venue,historical SVM (2000-2010),mixed-years SVM,words in both,"% papers with a historical keyword, 2000-2010","% papers with a historical keyword, 2011-2016",change (points)
+ICML,"learning, empirical, speech, derive, al, exploration, far, challenge","empirical, learning, derive, variables, speech, observations, policy, generative",4,69.2,66.0,-3.200000000000003
+NeurIPS,"neural, inference, gaussian, suggest, convergence, learning, bayesian, bounds","neural, bounds, gaussian, learning, suggest, consider, convex, inference",6,71.2,77.5,6.299999999999997
+KDD,"mining, discovery, datasets, frequent, clustering, accuracy, patterns, data","mining, discovery, clustering, datasets, accuracy, data, solve, frequent",7,86.2,85.5,-0.7000000000000028
+SIGMOD,"database, databases, sql, report, data, join, integration, complex","database, databases, processing, data, integration, report, schema, management",5,88.5,86.2,-2.299999999999997
+VLDB,"database, data, schema, storage, execution, query, databases, queries","database, schema, data, experimentally, query, index, execution, queries",6,93.2,91.9,-1.2999999999999972
+CVPR,"recognition, image, images, face, video, facial, tracking, texture","image, recognition, videos, images, face, registration, tracking, shape",5,83.6,80.5,-3.0999999999999943
+ICCV,"image, art, scenes, particle, images, actions, illumination, segmentation","art, image, reconstruction, dataset, combined, depth, scenes, frame",3,75.6,77.0,1.4000000000000057
+ACL,"corpus, translation, dependency, word, annotation, alignment, best, generation","corpus, translation, word, annotation, language, alignment, baseline, generation",6,61.9,64.3,2.3999999999999986
+CHI,"hci, usability, participants, interfaces, design, interaction, conducted, people","hci, participants, usability, interaction, design, interfaces, conducted, touch",7,76.3,79.2,2.9000000000000057
+SIGIR,"retrieval, ir, relevance, document, collections, filtering, track, collection","retrieval, document, relevance, search, collection, collections, effectiveness, track",6,75.8,64.0,-11.799999999999997
+WWW,"web, semantic, content, description, engine, xml, engines, popular","web, semantic, content, news, machines, description, media, social",4,83.1,58.3,-24.799999999999997
+ICRA,"robot, robots, robotic, robotics, planning, control, force, autonomous","robot, robotic, robots, robotics, planning, force, control, autonomous",8,82.2,83.8,1.5999999999999943
+INFOCOM,"packet, multicast, wireless, networks, tcp, throughput, routing, traffic","packet, wireless, networks, throughput, simulations, routing, traffic, delay",6,87.4,71.9,-15.5
+ICSE,"software, engineering, requirements, testing, code, program, test, specification","software, developers, engineering, requirements, program, code, testing, formal",6,84.2,84.5,0.29999999999999716
+CCS,"attacks, security, secure, key, scheme, access, policy, exploit","attacks, security, secure, key, exploit, analyze, scheme, protocols",6,86.4,84.2,-2.200000000000003
+STOC,"polynomial, log, constant, known, classical, lower, prove, approximation","log, polynomial, known, constant, prove, lower, classical, approximation",8,87.4,89.0,1.5999999999999943
